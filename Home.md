@@ -1,1 +1,1 @@
-Welcome to the GeorgiasPeachesJava wiki!
+https://github.com/libgdx/libgdx/wiki
